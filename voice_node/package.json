@@ -1,0 +1,13 @@
+{
+  "name": "acs-speech-gateway",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "@azure/communication-call-automation": "^1.2.0",
+    "@azure/communication-common": "^2.2.0",
+    "microsoft-cognitiveservices-speech-sdk": "^1.33.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.0"
+  }
+}

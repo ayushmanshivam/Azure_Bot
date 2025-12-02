@@ -1,0 +1,15 @@
+AZURE_OPENAI_ENDPOINT = "https://thota-mifx7ydl-eastus2.openai.azure.com/"
+AZURE_OPENAI_KEY = "3aGNhx5O8X32GI8rs0aYvmFXgG6rZwHEWKLxi4qKZKrYSf1BxsvtJQQJ99BKACHYHv6XJ3w3AAAAACOGXhFV"
+AZURE_SEARCH_ENDPOINT = "https://botsearch7000.search.windows.net"
+AZURE_SEARCH_KEY = "xbTxvWQ2G2wHTHvv6Rql1oVeBNUW8F70j9N3Ir0f4EAzSeCw3QEH"
+AZURE_SEARCH_INDEX = "kb_index"
+EMBEDDING_MODEL = "text-embedding-3-small"
+CHAT_MODEL = "gpt-4o"
+AZURE_TRANSLATOR_ENDPOINT = "https://api.cognitive.microsofttranslator.com/"
+AZURE_TRANSLATOR_KEY = "874CqgoJZSR4xyNYNdR5H2dLlzn29kUKcsDyuusKGmJy3TzCnmmsJQQJ99BKACYeBjFXJ3w3AAAbACOGDJYN"
+AZURE_TRANSLATOR_REGION = "eastus"
+
+SERVICE_NOW_INSTANCE = "https://dev205794.service-now.com"
+SERVICE_NOW_USER = "admin"
+SERVICE_NOW_PASSWORD = "5xcwKp-GF4*U"
+

@@ -1,0 +1,28 @@
+[project]
+name = "azure-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiohttp>=3.13.2",
+    "azure-cognitiveservices-speech>=1.47.0",
+    "azure-communication-callautomation>=1.5.0",
+    "azure-communication-identity>=1.5.0",
+    "azure-core>=1.36.0",
+    "azure-eventgrid>=4.22.0",
+    "azure-identity>=1.25.1",
+    "azure-search-documents>=11.6.0",
+    "azure-storage-blob>=12.27.1",
+    "botbuilder-core>=4.17.0",
+    "botbuilder-integration-aiohttp>=4.17.0",
+    "fastapi>=0.122.0",
+    "gunicorn>=23.0.0",
+    "langchain-core>=1.1.0",
+    "langgraph>=1.0.3",
+    "openai>=2.8.1",
+    "pydantic>=2.12.4",
+    "python-dotenv>=1.2.1",
+    "redis>=7.1.0",
+    "uvicorn>=0.38.0",
+]
